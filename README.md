@@ -1,59 +1,46 @@
-# Gava Originator Digital Tech — Salesforce CRM
+# My Salesforce CRM Learning Project
 
-A learning and development project documenting the design and configuration of a Salesforce CRM for Gava Originator Digital Tech.
+I am learning Salesforce by building a simple CRM for Gava Originator Digital Tech.
 
-## Project purpose
+I am still a beginner. I am learning how Salesforce works by making small changes, checking them and documenting what I have learned. This project is part of my journey towards becoming a Salesforce Administrator.
 
-Build a practical CRM foundation to help Gava manage business enquiries and, as the system develops, customer relationships, service requirements, sales opportunities, quotations, follow-ups and reporting.
+## What I want the CRM to do
 
-This repository records the requirements, configuration decisions, completed work, outstanding checks and visual evidence. It is also intended to demonstrate practical Salesforce Administrator skills.
+I want to use Salesforce to keep track of:
+- People who contact Gava.
+- The services they are interested in.
+- Their project needs.
+- Follow-ups and possible sales.
+- Quotes and basic reports.
 
-## Current environment
+## Where I am now
 
-- **Salesforce edition:** Developer Edition
-- **Salesforce org name shown in Setup:** Gava Originator Agency
-- **Primary administrator:** One active System Administrator user confirmed during the build
-- **Build status:** Lead configuration in progress; this is not a production deployment.
+I am using a Salesforce Developer Edition to practise. It is a learning environment, not a finished system for real business use.
 
-Developer Edition is being used for learning and prototyping. Production suitability, licensing, security, privacy, backups and integrations must be assessed separately before real business use.
+So far, I have:
+- Added four Gava enquiry fields to Leads.
+- Put those fields into a section called **Gava Service Requirements** on the Lead (Sales) Layout.
+- Added WhatsApp, Social Media and Email Inquiry as Lead Sources.
+- Reviewed the standard Lead Status options.
+- Opened a Lead record to check that my new fields appear.
 
-## Current progress
+I still need to check some settings and test the work. I have not finished the CRM.
 
-The Lead object has been configured with Gava-specific enquiry fields:
+## What I am learning next
 
-- Service Interested In
-- Estimated Budget
-- Project Requirements
-- Preferred Contact Method
+1. Check the Help Text and field access settings.
+2. Practise creating and updating test Leads.
+3. Learn how Accounts and Contacts work.
+4. Learn how Opportunities and Quotes work.
+5. Set up simple follow-up activities.
+6. Learn how to create reports and dashboards.
 
-A **Gava Service Requirements** section was added to the **Lead (Sales) Layout**. That layout was assigned to the System Administrator profile and checked on a Lead record.
+I will only look at connecting the Gava website after the basic CRM is working properly.
 
-Lead Source was extended with WhatsApp, Social Media and Email Inquiry. Purchased List was deactivated rather than deleted. The standard Lead Status values were reviewed and retained.
+## About this project
 
-See [the development log](documentation/2026-12-14-salesforce-build-log.md) for details and the outstanding work list.
+This repository is my learning record. It shows what I have tried, what I have completed, what is still outstanding and what I learn along the way.
 
-## Repository structure
+Some Salesforce images may be recreated examples. If an image is not a real screenshot from my Salesforce account, it must be labelled as an **illustrative mockup**.
 
-- `documentation/` — build log, configuration decisions and visual-evidence notes
-- `CHANGELOG.md` — dated summary of repository and CRM build changes
-- `screenshots/` — reserved for genuine, sanitised Salesforce screenshots when supplied
-
-## Evidence and privacy
-
-Any recreated interface visuals must be labelled **illustrative mockups**, not genuine screenshots or proof of live Salesforce configuration. Genuine screenshots should be reviewed and sanitised before publication.
-
-Do not commit customer personal information, South African ID numbers, private contact details, passwords, access tokens, Salesforce session information, org secrets or confidential business data.
-
-## Planned work
-
-1. Complete the Help Text and field-level security checks for the custom Lead fields.
-2. Test Lead creation and enquiry capture using fictional test data.
-3. Review the Account, Contact, Opportunity and Quote configuration.
-4. Define follow-up activities and a simple sales process.
-5. Build useful reports and dashboards.
-6. Review access, data protection and production licensing before any live deployment.
-7. Consider connecting the Gava website enquiry forms only after the CRM foundation is stable.
-
-## Scope
-
-This repository documents the Gava Originator Digital Tech CRM project. Other client systems and unrelated CRM projects are outside this repository's scope.
+I will use fictional test information in examples and will not publish private customer details, passwords or account information.
