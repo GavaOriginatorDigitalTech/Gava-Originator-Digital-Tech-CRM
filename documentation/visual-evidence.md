@@ -1,34 +1,17 @@
-# Visual Evidence Register
+# Salesforce Images and Screenshots
 
-## Important distinction
+I am using images to help explain what I am learning in Salesforce.
 
-The Salesforce interface images generated during the documentation session are **recreated illustrative mockups**. They are not screenshots captured from the live Salesforce org and must not be presented as proof that a setting was saved or that a record exists.
+## Important
 
-The mockup board was intended to explain these nine areas:
+Some images created for this project are **illustrative mockups**. They are examples of what a Salesforce screen may look like. They are not screenshots taken from my actual Salesforce account.
 
-1. Salesforce organisation overview.
-2. Gava Lead custom fields.
-3. Service Interested In picklist values.
-4. Gava Service Requirements page layout section.
-5. Page layout assignment.
-6. Example Lead record with Gava fields.
-7. Lead Source values.
-8. Lead Status values.
-9. Lead Source field description.
+I will label mockups clearly so that nobody mistakes them for real evidence.
 
-Use these images only as explanatory illustrations. Actual configuration evidence should come from fresh, sanitised screenshots captured directly from the Salesforce org.
+## Real screenshots
 
-## Genuine screenshot checklist
+As I continue learning, I can add genuine screenshots from my Salesforce account. Before sharing them, I must hide private information such as names, phone numbers, email addresses, passwords and account details.
 
-Before committing a real screenshot:
+## Current status
 
-- Remove or mask customer names, phone numbers, email addresses and identity numbers.
-- Hide usernames, org identifiers, login/session details and other sensitive account information where possible.
-- Do not include passwords, access tokens, recovery codes or private URLs.
-- Keep enough of the Salesforce interface visible to show what setting or page is being documented.
-- Add a caption with the date and the exact configuration area shown.
-- Do not alter an image in a way that changes the meaning of the evidence.
-
-## Current repository status
-
-No genuine Salesforce screenshots are included by this document. The `screenshots/` directory is reserved for reviewed evidence files.
+This document does not confirm that real Salesforce screenshots have been uploaded. The screenshots folder is reserved for genuine images that have been checked before sharing.
